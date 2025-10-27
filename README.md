@@ -3,7 +3,7 @@
 **Student:** CHEN Yue (25058134G)  
 **Language / Environment:** Python 3.10
 ## Contents
-- [Environment & Installation](#environment--installation)  
+- [Environment](#environment)  
 - [Repository / File Layout](#repository--file-layout)  
 - [How to run (quick examples)](#how-to-run-quick-examples)  
 - [Common CLI / config options](#common-cli--config-options)  
@@ -20,7 +20,7 @@
 
 ---
 
-## Environment & Installation
+## Environment
 
 This project is implemented and tested with **Python 3.10**. The main required packages are:
 
@@ -30,5 +30,7 @@ This project is implemented and tested with **Python 3.10**. The main required p
 - `matplotlib` — plotting routes and convergence curves  
 - `scikit-learn` — K-Means clustering for large-scale task  
 - `pandas` — (optional) data I/O and tables
+
+## Repository / File Layout
 
 
